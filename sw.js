@@ -1,5 +1,5 @@
-const CACHE = 'conquest-mxf378zc';
-const BASE = "/pinksons-army-builder";
+const CACHE = 'conquest-mxf3g3wn';
+const BASE = "/the-sovereigns-army-builder";
 const SHELL = BASE + '/index.html';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll([SHELL, BASE + '/manifest.webmanifest'])).then(() => self.skipWaiting()));
