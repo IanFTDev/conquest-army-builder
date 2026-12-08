@@ -1,22 +1,22 @@
 {
-  "name": "Conquest Army Builder",
-  "short_name": "Conquest",
-  "description": "Build and share Conquest: The Last Argument of Kings army lists.",
-  "start_url": "/conquest-army-builder/",
-  "scope": "/conquest-army-builder/",
+  "name": "Pinkson's Army Builder",
+  "short_name": "Pinkson's",
+  "description": "Pinkson's Army Builder: build and share Conquest army lists.",
+  "start_url": "/pinksons-army-builder/",
+  "scope": "/pinksons-army-builder/",
   "display": "standalone",
   "orientation": "portrait",
   "theme_color": "#3a2e22",
   "background_color": "#ece3cf",
   "icons": [
     {
-      "src": "/conquest-army-builder/icons/icon-192.png",
+      "src": "/pinksons-army-builder/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/conquest-army-builder/icons/icon-512.png",
+      "src": "/pinksons-army-builder/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
