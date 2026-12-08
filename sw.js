@@ -1,4 +1,4 @@
-const CACHE = 'conquest-mxf1f96h';
+const CACHE = 'conquest-mxf1yfbt';
 const BASE = "/conquest-army-builder";
 const SHELL = BASE + '/index.html';
 self.addEventListener('install', (e) => {
