@@ -1,0 +1,21 @@
+# Conquest Army Builder
+
+A free, unofficial army builder for *Conquest: The Last Argument of Kings*:
+build lists, check legality, share armies by QR code, and track tournament
+scenario scores.
+
+## Use it
+
+- **Web / iPhone / Android:** https://ianftdev.github.io/conquest-army-builder/
+  Works in any browser. To install it like an app: iPhone Safari > Share >
+  *Add to Home Screen*; Android Chrome > menu > *Install app*. Works offline
+  after the first visit.
+- **Android app (APK):** download the `.apk` from the
+  [latest release](https://github.com/IanFTDev/conquest-army-builder/releases/latest),
+  open it, and allow installing from your browser when Android asks.
+
+Your armies are saved on your device only.
+
+This is a fan-made tool, not affiliated with or endorsed by Para Bellum
+Wargames. Conquest and its factions are trademarks of Para Bellum Wargames.
+This repository holds only the built app.
