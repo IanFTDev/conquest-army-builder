@@ -1,4 +1,4 @@
-const CACHE = 'conquest-mxf2rsw1';
+const CACHE = 'conquest-mxf378zc';
 const BASE = "/pinksons-army-builder";
 const SHELL = BASE + '/index.html';
 self.addEventListener('install', (e) => {
