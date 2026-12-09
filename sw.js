@@ -1,4 +1,4 @@
-const CACHE = 'conquest-mxflz78m';
+const CACHE = 'conquest-mxfmyh23';
 const BASE = "/the-sovereigns-army-builder";
 const SHELL = BASE + '/index.html';
 self.addEventListener('install', (e) => {
